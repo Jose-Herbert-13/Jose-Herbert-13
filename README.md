@@ -1,21 +1,36 @@
-<picture>
-  <img src="./banner.svg" alt="J. Herbert · Desenvolvimento web e mobile" width="880">
-</picture>
+<img src="./banner.svg" alt="J. Herbert · Desenvolvimento web e mobile. Um notebook em pixel art sob um céu noturno." width="880">
 
-[**Portfólio**](https://portifolio-murex-nine-62.vercel.app/) · [**Repositórios**](https://github.com/Jose-Herbert-13?tab=repositories) · [**Projeto Morea**](https://github.com/Morea-IFS)
+[**Portfólio**](https://portifolio-murex-nine-62.vercel.app/) · [**Repositórios**](https://github.com/Jose-Herbert-13?tab=repositories) · [**Projeto Morea**](https://github.com/Morea-IFS) · [**Atividade**](https://github.com/Jose-Herbert-13#js-contribution-activity-description)
 
 ## Olá, eu sou o Herbert
 
 Desenvolvo aplicações web e exploro desenvolvimento mobile com Flutter. No Projeto Morea do Instituto Federal de Sergipe, colaboro em ferramentas para o dia a dia do campus. Também desenvolvo projetos próprios, como uma plataforma de exercícios para o ensino fundamental.
 
-## Projetos em destaque
+## ⚒ Inventário de tecnologias
 
-- **[Estudos Fundamental](https://github.com/Jose-Herbert-13/estudos-fundamental)** · Exercícios interativos de Português e Matemática para o 4º ano, com feedback imediato e acompanhamento do progresso. [Experimentar](https://estudos-fundamental.vercel.app/)
+**Web** · TypeScript, React, Next.js e Tailwind CSS
+
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind&amp;theme=dark" alt="Ícones de TypeScript, React, Next.js e Tailwind CSS" height="42">
+
+**Mobile** · Dart, Flutter e Android Studio
+
+<img src="https://skillicons.dev/icons?i=dart,flutter,androidstudio&amp;theme=dark" alt="Ícones de Dart, Flutter e Android Studio" height="42">
+
+## 🗺 Mapa de projetos
+
+### Projetos próprios
+
+- **[Estudos Fundamental](https://github.com/Jose-Herbert-13/estudos-fundamental)** · Exercícios de Português e Matemática para o 4º ano, com feedback imediato e acompanhamento do progresso. [Experimentar](https://estudos-fundamental.vercel.app/)
+- **[Portfólio](https://github.com/Jose-Herbert-13/Portifolio)** · Meu espaço na web para apresentar projetos. [Abrir site](https://portifolio-murex-nine-62.vercel.app/)
+
+### Projetos em equipe
+
 - **[MERO](https://github.com/Morea-IFS/mapa-ifs-react)** · Mapa interativo do IFS com rotas entre andares e opção de priorizar rampas.
 - **[Trancadura](https://github.com/Morea-IFS/trancadura-web-react)** · Interface web para gerenciar o acesso à sala do Projeto Morea.
 - **[UniGo](https://github.com/Augusto-Junior12/Projeto-mobile)** · Aplicativo acadêmico em Flutter voltado à mobilidade universitária.
 
-## Tecnologias
+## 🏆 Conquistas desbloqueadas
 
-**Web** · TypeScript, React, Next.js e Tailwind CSS  
-**Mobile** · Dart e Flutter
+[**Pull Shark ×2**](https://github.com/Jose-Herbert-13?achievement=pull-shark&tab=achievements) · [**Quickdraw**](https://github.com/Jose-Herbert-13?achievement=quickdraw&tab=achievements) · [**YOLO**](https://github.com/Jose-Herbert-13?achievement=yolo&tab=achievements)
+
+[Ver o mapa de contribuições no GitHub ↓](https://github.com/Jose-Herbert-13#js-contribution-activity-description)
