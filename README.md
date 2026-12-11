@@ -12,13 +12,13 @@ Desenvolvo aplicações web e exploro desenvolvimento mobile com Flutter. No Pro
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&amp;theme=dark" alt="Ícones de HTML, CSS, JavaScript, TypeScript, React, Next.js e Tailwind CSS" height="42">
 
-**Mobile** · Dart e Flutter
+**Mobile** · Dart, Flutter e React Native
 
-<img src="https://skillicons.dev/icons?i=dart,flutter&amp;theme=dark" alt="Ícones de Dart e Flutter" height="42">
+<img src="https://skillicons.dev/icons?i=dart,flutter,react&amp;theme=dark" alt="Ícones de Dart, Flutter e React Native" height="42">
 
-**Back-end** · Java
+**Linguagens** · Java e C++
 
-<img src="https://skillicons.dev/icons?i=java&amp;theme=dark" alt="Ícone de Java" height="42">
+<img src="https://skillicons.dev/icons?i=java,cpp&amp;theme=dark" alt="Ícones de Java e C++" height="42">
 
 **Bancos de dados** · SQL com MySQL, PostgreSQL e SQL Server
 
