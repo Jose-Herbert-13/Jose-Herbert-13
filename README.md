@@ -8,13 +8,21 @@ Desenvolvo aplicações web e exploro desenvolvimento mobile com Flutter. No Pro
 
 ## ⚒ Inventário de tecnologias
 
-**Web** · TypeScript, React, Next.js e Tailwind CSS
+**Web** · HTML, CSS, JavaScript, TypeScript, React, Next.js e Tailwind CSS
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind&amp;theme=dark" alt="Ícones de TypeScript, React, Next.js e Tailwind CSS" height="42">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&amp;theme=dark" alt="Ícones de HTML, CSS, JavaScript, TypeScript, React, Next.js e Tailwind CSS" height="42">
 
 **Mobile** · Dart, Flutter e Android Studio
 
 <img src="https://skillicons.dev/icons?i=dart,flutter,androidstudio&amp;theme=dark" alt="Ícones de Dart, Flutter e Android Studio" height="42">
+
+**Back-end** · Java
+
+<img src="https://skillicons.dev/icons?i=java&amp;theme=dark" alt="Ícone de Java" height="42">
+
+**Bancos de dados** · SQL com MySQL, PostgreSQL e SQL Server
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres&amp;theme=dark" alt="Ícones de MySQL e PostgreSQL" height="42"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="Ícone de SQL Server" height="42">
 
 ## 🗺 Mapa de projetos
 
