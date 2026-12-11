@@ -12,9 +12,9 @@ Desenvolvo aplicações web e exploro desenvolvimento mobile com Flutter. No Pro
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&amp;theme=dark" alt="Ícones de HTML, CSS, JavaScript, TypeScript, React, Next.js e Tailwind CSS" height="42">
 
-**Mobile** · Dart, Flutter e Android Studio
+**Mobile** · Dart e Flutter
 
-<img src="https://skillicons.dev/icons?i=dart,flutter,androidstudio&amp;theme=dark" alt="Ícones de Dart, Flutter e Android Studio" height="42">
+<img src="https://skillicons.dev/icons?i=dart,flutter&amp;theme=dark" alt="Ícones de Dart e Flutter" height="42">
 
 **Back-end** · Java
 
